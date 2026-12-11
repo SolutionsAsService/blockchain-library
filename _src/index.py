@@ -74,8 +74,8 @@ for slug, _, _ in T.TOPICS:
         if h not in cache:
             cache[h] = pdfmeta.read(p)
         m = cache[h]
-        title = T.title_of(f, m["meta_title"])
-        _, others = T.auto_topics(f, title, m["text"])
+        title = T.title_of(T.ORIGINAL_NAME.get(f, f), m["meta_title"])
+        _, others = T.auto_topics(T.ORIGINAL_NAME.get(f, f), title, m["text"])
         papers.append({
             "id": h[:10], "sha256": h, "file": f, "path": f"papers/{slug}/{f}", "topic": slug, "also": others, "title": title,
             "year": T.YEAR_OVERRIDE.get(f) or year(m["text"], m["created"]), "pages": m["pages"], "bytes": os.path.getsize(p),

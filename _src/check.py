@@ -116,6 +116,19 @@ for s, h in H.items():
     if P.contrast(P.ink(h), P.wash(h)) < 4.5: bad(f"palette: {s} ink fails 4.5:1 on its wash")
     if P.delta_e(h, P.SIGNAL) < 30: bad(f"palette: signal too close to {s}")
 if P.contrast("#eef1f7", P.NIGHT2) < 7: bad("palette: text on the block ground")
+# 6. Shadw packs the checkout into ustar archives under "workspace/": a path must split at a "/" into a prefix of at most
+# 155 bytes and a name of at most 100 bytes (a long-name fallback is invisible to the litebox guest, so the build fails).
+def ustar_ok(rel):
+    b = ("workspace/" + rel).encode()
+    if len(b) <= 100: return True
+    return any(c == 47 and i <= 155 and 0 < len(b) - i - 1 <= 100 for i, c in enumerate(b))
+assert not ustar_ok("papers/x/" + "a" * 120 + ".pdf"), "ustar self-test: a 120-byte name was accepted"
+for root_dir, dirs, files in os.walk(ROOT):
+    dirs[:] = [d for d in dirs if d != ".git"]
+    for f in files:
+        rel = os.path.relpath(os.path.join(root_dir, f), ROOT)
+        if not ustar_ok(rel): bad(f"shadw: {rel} cannot be packed into a ustar header (name over 100 bytes); shorten it")
+
 lo = min(P.delta_e(a, b) for a, b in itertools.combinations(H.values(), 2))
 print(f"{len(cat)} papers, {len(T.TOPICS)} topics, {copies} duplicate copies, min delta-E {lo:.1f}, min hue contrast {min(P.contrast(h, P.NIGHT) for h in H.values()):.1f}:1 on night")
 if errs:

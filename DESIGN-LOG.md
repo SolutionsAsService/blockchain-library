@@ -123,7 +123,7 @@ Found by me, not the panel: ticking "Bitcoin" (32 papers) showed 127 results bec
 - Resume point: a second WHOLE round by Krug, Mace, Cairo and Debord on this final state (setting `full` would close S2 and S3).
 - Read, Download and GitHub links: tested against GitHub after the push (see the final report), not before.
 - Not tested: a screen reader, forced colours, reduced motion, a real phone, keyboard use of the library on a real browser beyond one scripted focus check.
-- `blockchain.shadw.app` has not been confirmed up.
+- `blockchain.shadw.app`: the first Shadw build failed on two over-long file names (fixed after the build log was pasted); a second build has not been seen.
 
 ## Graph amendments (double loop)
 The criterion held (MAYA worked as a test for the chain). The panel failed once: three measuring-style seats did not catch that a topic's count and its filtered result disagreed, because none was asked to click a filter and compare. Amendment: add to the Evidence seat's duties on any faceted browser, "tick each facet and compare the result count with the facet's printed count".

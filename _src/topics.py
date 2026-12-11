@@ -159,5 +159,12 @@ def auto_topics(f, title, text):
 # Year corrections for papers whose first pages cite an earlier date than their own (for example the Ethereum white paper
 # opens by mentioning Bitcoin's January 2009 launch). Keyed by file name; the About page says years are estimates.
 YEAR_OVERRIDE = {
-    "Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf": 2014,
+    "Ethereum_white_paper-vitalik-buterin.pdf": 2014,
+}
+
+# Shadw packs the checkout into ustar archives, which cannot hold a file name over 100 bytes, so two long names were
+# shortened. Titles are still looked up by the original name. Keyed by the current file name.
+ORIGINAL_NAME = {
+    "Ethereum_white_paper-vitalik-buterin.pdf": "Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf",
+    "An Ultra-low Latency and Failure Resilient Distributed File System.pdf": "An Ultra-low Latency and Failure Resilient Distributed File System for Shared Storage Cloud Database.pdf",
 }

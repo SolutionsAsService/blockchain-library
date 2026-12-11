@@ -749,8 +749,8 @@
   {
    "id": "ca27e619ad",
    "sha256": "ca27e619ad24d9d24cc0d20dcd0fe43e70deeaf7e324a6eaba7524c71b3092f4",
-   "file": "An Ultra-low Latency and Failure Resilient Distributed File System for Shared Storage Cloud Database.pdf",
-   "path": "papers/scaling/An Ultra-low Latency and Failure Resilient Distributed File System for Shared Storage Cloud Database.pdf",
+   "file": "An Ultra-low Latency and Failure Resilient Distributed File System.pdf",
+   "path": "papers/scaling/An Ultra-low Latency and Failure Resilient Distributed File System.pdf",
    "topic": "scaling",
    "also": [
     "consensus",
@@ -4515,8 +4515,8 @@
   {
    "id": "712053058a",
    "sha256": "712053058a2af2f79e332f4222bdfd5d6376b94e0d85c53a4255a608043f078a",
-   "file": "Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf",
-   "path": "papers/ethereum/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf",
+   "file": "Ethereum_white_paper-vitalik-buterin.pdf",
+   "path": "papers/ethereum/Ethereum_white_paper-vitalik-buterin.pdf",
    "topic": "ethereum",
    "also": [
     "platforms",
