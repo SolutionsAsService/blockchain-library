@@ -4,6 +4,30 @@
     
 # Blockchain and cryptocurrency Library:
 Collection of useful documents about Bitcoin, Ethereum, blockchain technologies and distributed system.
+## Browse the library
+
+**[blockchain.shadw.app](https://blockchain.shadw.app)** is a searchable front end for the 335 papers in this repository: filter by topic, estimated year and length, sort, or press Random paper. Each paper opens in a PDF viewer straight from this repository, or downloads from GitHub. The site is static: it holds a catalogue (`site/data/papers.json`) and loads the PDFs from `raw.githubusercontent.com`.
+
+## What is where
+
+| Folder | Holds |
+|---|---|
+| `papers/<topic>/` | 335 PDFs in nine topics: bitcoin, consensus, ethereum, foundations, industry, platforms, privacy, scaling, security |
+| `papers/_duplicates/` | 18 byte-identical copies of papers kept elsewhere, so nothing was deleted |
+| `slides/`, `code/`, `images/`, `extras/` | the four slide decks, the code snippets, the chart image and one partial download |
+| `site/` | the built site (committed, so the host needs no build) |
+| `_src/` | the generators: `organize.py`, `index.py` (reads the PDFs into `catalogue.json`), `build.py` (writes `site/`), `check.py` |
+
+Topics, titles and years are worked out from the PDF text and file names, with a few hand corrections in `_src/topics.py`; years are estimates, shown as "c. YYYY". Each topic page prints a root hash of its PDFs, and the About page gives the shell command that reproduces it.
+
+To rebuild after adding a PDF to `papers/<topic>/`:
+
+```sh
+python3 _src/index.py && python3 _src/build.py && python3 _src/check.py
+```
+
+The papers belong to their authors; this is a reading list, not a licence.
+
 ## To contribute
 Contribution are always welcome and recommended! Here is how:
 

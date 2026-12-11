@@ -1,0 +1,5 @@
+# Carry-forward (facts this run established by measurement)
+- `raw.githubusercontent.com` serves PDFs as `application/octet-stream` (they download rather than display) with `access-control-allow-origin: *`; a viewer such as pdf.js is needed for "Read". Not yet tested against the reorganised paths. Set by: reading the headers; changed M4.
+- A shell glob `*.pdf` skips `.PDF`; the root hash for a folder with an uppercase extension only reproduces with `find -iname`. Measured on `papers/privacy` (4784ddcfad09 against dfc01f73d9de). Changed M5.
+- An absolutely positioned visually-hidden span inside a link made three pages scroll sideways on phones until its parent had `position:relative`. A long unbreakable blurb string widened a one-column grid until `overflow-wrap:anywhere` and `min-width:0` were added to its items; `check_floor.py` measured only the home page by default, so topic pages needed their own per-page overflow sweep at 360, 390, 430 and 768 px.
+- A topic checkbox whose printed count (32) disagreed with its result (127) came from filtering on secondary keyword topics; filter on the same field the count uses.
