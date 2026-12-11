@@ -105,7 +105,7 @@ a{{color:inherit}}h1,h2,h3{{line-height:1.12;margin:0;letter-spacing:-.01em}}
 .blk a:hover{{background:#182033;border-color:var(--c)}}
 .blk::after{{content:"";position:absolute;top:50%;right:-15px;width:15px;border-top:2px dashed #3a4560}}
 .blk:nth-child(3n)::after{{display:none}}
-.blk .nm{{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:#fff}}.blk .nm::after{{content:'\2192';flex:none;margin-left:auto;color:var(--c);font-weight:400}}.blk .nm .gl{{color:var(--c)}}
+.blk .nm{{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:#fff}}.blk .nm::after{{content:'\\2192';flex:none;margin-left:auto;color:var(--c);font-weight:400}}.blk .nm .gl{{color:var(--c)}}
 .blk .ct{{display:flex;align-items:baseline;gap:8px;margin:2px 0 0}}.blk .ct b{{font:700 34px/1 var(--mono);color:var(--c)}}.blk .ct span{{font-size:15px;color:#b9c2d4}}
 .blk svg.yr{{display:block;width:100%;height:30px;margin:6px 0 4px}}.blk svg.yr rect{{fill:var(--c)}}
 .blk .hs{{font:12.5px var(--mono);color:#98a3b8;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
